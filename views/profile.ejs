@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="profile">
+    <h1>Профиль</h1>
+    <img src="<%= user.profilePic ? '/images/profile_pics/' + user.profilePic : '' %>" alt="Фото профиля">
+    <p><strong>Имя:</strong> <%= user.name %></p>
+    <p><strong>Email:</strong> <%= user.email %></p>
+    <div class="editCont">
+    <a class="edit" href="/edit-profile/<%= user.id %>">Изменить</a>
+</div>
+</div>
+</body>
+</html>
